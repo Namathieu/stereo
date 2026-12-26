@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Tutoriel Juge - Métiers de Stéréopoly</title>
+  <meta name="description" content="Cours et tutoriel complet pour exercer le métier de Juge sur Stéréopoly : diplôme requis, prérequis, missions, démarrage et bonnes pratiques.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="../assets/logo.jpg">
+  <link rel="apple-touch-icon" href="../assets/logo.jpg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>(function(){var t=localStorage.getItem("stereopoly-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+</head>
+<body class="theme-justice">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/logo.jpg" alt="" width="34" height="34">
+        <span>
+          Stéréopoly Métiers
+          <span class="brand-sub">Guide &amp; Répertoire</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a class="nav-link is-active" href="../index.html#repertoire">Répertoire</a>
+        <a class="nav-link nav-hide-sm" href="../index.html#cat-sans-diplome">Sans diplôme</a>
+        <a class="nav-link nav-external" href="https://stereopoly.fr" target="_blank" rel="noopener noreferrer">stereopoly.fr <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le thème clair ou sombre" title="Changer de thème">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="../index.html">Répertoire</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <a href="../index.html#cat-justice">Métiers de la Justice</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page">Juge</span>
+      </nav>
+
+      <div class="page-hero-top">
+        <div class="page-title-wrap">
+          <div class="page-icon-title">
+            <span class="icon-badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+            <div>
+              <div class="page-subtitle">Métiers de la Justice</div>
+              <h1>Juge</h1>
+            </div>
+          </div>
+          <p class="page-lead">Fonction prestigieuse du secteur public et mieux rémunérée en salaire minimum (500/jour), le Juge incarne l&#x27;autorité judiciaire et garantit l&#x27;application équitable du droit polien.</p>
+          <div class="badge-row">
+            <span class="badge badge-public">Secteur public</span><span class="badge badge-accent">Métiers de la Justice</span><span class="badge badge-salary"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></svg> Salaire min. : 500/jour</span><span class="badge badge-diploma"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Études de Droit (MJ)</span><span class="badge badge-spec">+ Études de Spécialisation en Magistrature (MJ)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container tutorial-layout">
+    <article class="tutorial-article">
+      <section class="content-card" id="presentation">
+        <h2><span class="step-num">1</span> Présentation &amp; rôle en ville</h2>
+        <blockquote class="official-quote">
+          « Vous présidez des audiences et tranchez les litiges en appliquant la loi. Vous écoutez attentivement les plaidoiries et rédigez des décisions motivées. Votre impartialité et votre connaissance du droit polien sont cruciales. »
+          <cite>Description officielle du métier sur Stéréopoly</cite>
+        </blockquote>
+        <p>Fonction prestigieuse du secteur public et mieux rémunérée en salaire minimum (500/jour), le Juge incarne l&#x27;autorité judiciaire et garantit l&#x27;application équitable du droit polien.</p>
+      </section>
+
+      <section class="content-card" id="prerequis">
+        <h2><span class="step-num">2</span> Diplôme requis &amp; conditions d'accès</h2>
+        <p>Pour exercer comme <strong>Juge</strong>, deux formations universitaires sont exigées : le diplôme principal <strong>Études de Droit (MJ)</strong> suivi obligatoirement de la spécialisation <strong>Études de Spécialisation en Magistrature (MJ)</strong>.</p>
+        <div class="prereq-grid">
+          <div class="prereq-item prereq-item-accent">
+            <span class="prereq-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> Diplôme principal</span>
+            <span class="prereq-value">Études de Droit (MJ)</span>
+          </div>
+          <div class="prereq-item">
+            <span class="prereq-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg> Spécialisation</span>
+            <span class="prereq-value">Études de Spécialisation en Magistrature (MJ)</span>
+          </div>
+          <div class="prereq-item">
+            <span class="prereq-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg> Secteur</span>
+            <span class="prereq-value">Secteur public</span>
+          </div>
+          <div class="prereq-item">
+            <span class="prereq-label"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></svg> Rémunération</span>
+            <span class="prereq-value">500/jour minimum</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card" id="demarrer">
+        <h2><span class="step-num">3</span> Comment démarrer : étape par étape</h2>
+        <ol class="steps-list">
+              <li>
+                <strong>Obtenir les Études de Droit (MJ)</strong>
+                Commencez par valider le diplôme de base en Droit (MJ).
+              </li>
+              <li>
+                <strong>Compléter la Spécialisation en Magistrature (MJ)</strong>
+                Poursuivez vos études avec la spécialisation obligatoire pour accéder à la magistrature.
+              </li>
+              <li>
+                <strong>Prendre vos fonctions au tribunal</strong>
+                Intégrez le secteur public judiciaire et prenez connaissance des affaires en attente.
+              </li>
+              <li>
+                <strong>Conduire les audiences et rendre vos décisions</strong>
+                Écoutez chaque partie avec neutralité, vérifiez les lois applicables et motivez clairement chaque jugement.
+              </li>
+        </ol>
+      </section>
+
+      <section class="content-card" id="missions">
+        <h2><span class="step-num">4</span> Missions &amp; fonctionnement au quotidien</h2>
+        <p>Voici les principaux piliers d'activité à maîtriser pour réussir en tant que <strong>Juge</strong> :</p>
+        <div class="mission-grid">
+              <div class="mission-box">
+                <h3>Présidence des audiences</h3>
+                <p>Organiser les débats, distribuer la parole et maintenir la sérénité au tribunal.</p>
+              </div>
+              <div class="mission-box">
+                <h3>Écoute &amp; analyse des preuves</h3>
+                <p>Examiner impartialement les plaidoiries des avocats et les pièces du dossier.</p>
+              </div>
+              <div class="mission-box">
+                <h3>Rédaction de décisions motivées</h3>
+                <p>Trancher les litiges en expliquant précisément comment la loi polienne s&#x27;applique.</p>
+              </div>
+        </div>
+      </section>
+
+      <section class="content-card" id="progression">
+        <h2><span class="step-num">5</span> Rentabilité, réputation &amp; évolution</h2>
+        <p>Avec un salaire minimum de 500/jour, Juge récompense un parcours d&#x27;études exigeant. Votre crédibilité repose entièrement sur votre neutralité et la qualité juridique de vos décisions, qui font jurisprudence dans la vie de la ville.</p>
+      </section>
+
+      <section class="content-card" id="conseils">
+        <h2><span class="step-num">6</span> Bonnes pratiques &amp; pièges à éviter</h2>
+        <div class="callout-grid">
+          <div class="callout callout-tip">
+            <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg> À privilégier</h3>
+            <ul>
+                  <li>Restez strictement impartial, même lorsque vous connaissez les parties impliquées.</li>
+                  <li>Justifiez toujours vos jugements en citant clairement les articles ou principes du droit polien.</li>
+                  <li>Collaborez efficacement avec les avocats et les forces de l&#x27;ordre pour la tenue des dossiers.</li>
+            </ul>
+          </div>
+          <div class="callout callout-warn">
+            <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg> Erreurs à éviter</h3>
+            <ul>
+                  <li>Prendre parti pendant une audience ou trancher sur la base d&#x27;opinions plutôt que de la loi.</li>
+                  <li>Rendre des décisions floues ou non motivées qui créent des contestations.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card" id="lois">
+        <div class="content-card-head"><h2><span class="step-num">7</span> Lois &amp; cadre légal à connaître</h2><button class="laws-toggle-btn" id="toggle-all-laws" type="button">Tout déplier</button></div>
+        <p class="laws-intro">
+          Voici les <strong>20 lois officielles</strong> de Stéréopoly directement pertinentes pour exercer le métier de <strong>Juge</strong> en toute conformité. Cliquez sur une loi pour déplier ses règles clés et ses peines maximales.
+        </p>
+        <div class="law-list">
+          <details class="law-card" open>
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code law-code-main">Code J • Loi n°101</span>
+                <span class="law-title">Loi relative à la réglementation du pouvoir judiciaire</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Impartialité, sérieux, suivi du dossier jusqu&#x27;au verdict et interdiction d&#x27;appartenir à une famiglia mafieuse.</li>
+                  <li>Juges, Procureurs et Substituts : casier vierge exigé (hors divorce/paternité) ; non-réponse sous 72 h = avertissement possible.</li>
+                  <li>Avocats : obligation d&#x27;informer le client (nom du juge, date d&#x27;audience, compte rendu) et d&#x27;assurer une défense sérieuse.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Jusqu&#x27;à 10 h IRL de prison (50 j), 1 000 € d&#x27;amende, dédommagement et retrait Spé. Magistrature / SciPol.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=101" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°120</span>
+                <span class="law-title">Loi relative au déroulement d’une instruction</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Ouverture via le greffe avec identités, faits, loi invoquée et preuves ; frais de procédure + avocat (max 500 €) à la charge de la partie responsable.</li>
+                  <li>Faits graves (≥ 3 tirs en 24 h, corruption, préjudice &gt; 5 000 €, sécurité État) : procès avec jurés obligatoire.</li>
+                  <li>Le Juge avertit le défendeur (délai 48 h pour répondre), puis 9 jours max pour convenir d&#x27;une date ; prescription à 90 jours IRL.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Avertissement puis jusqu&#x27;à 1 000 € d&#x27;amende, 24 h de prison et retrait diplôme + Spé. Magistrature.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=120" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°122</span>
+                <span class="law-title">Loi relative à l’audience (et comparutions immédiates)</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Le Juge fixe ses règles d&#x27;audience avant le procès ; 3 avertissements = suspension + plainte pour outrage. Les jurés ont 12 h pour voter.</li>
+                  <li>Comparution immédiate (sans avocat de la défense possible) pour : amendes fiscales abusives sur ≥ 5 pols en 24 h, enfermements abusifs ≥ 5 pols en 24 h, détournement Caisse d&#x27;État, abus de juge/politicien, vente d&#x27;une création plagiée.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Vice d&#x27;audience ou comparution abusive : appel, jusqu&#x27;à 1 000 € d&#x27;amende, 24 h de prison et retrait des diplômes concernés.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=122" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°121</span>
+                <span class="law-title">Loi relative aux preuves</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Toute preuve doit afficher a minima : nom du pol, date, heure et page concernée (screen PC, téléphone ou module du jeu).</li>
+                  <li>Les captures extérieures (notamment Discord) sont strictement irrecevables.</li>
+                  <li>Durée de validité : 30 ans poliens (90 jours IRL) à partir des faits ; seuls le Juge Suprême et le Procureur peuvent censurer une preuve.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Fausses preuves ou preuves invalides sciemment utilisées : 1 000 € d&#x27;amende, 24 h prison, retrait diplôme de juge et dédommagement.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=121" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°104</span>
+                <span class="law-title">Loi relative aux peines coercitives</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Seul le Ministère Public (Procureur/Substitut) peut requérir une peine de prison ou d&#x27;internement psychiatrique.</li>
+                  <li>Un avocat de partie civile ou une victime ne peut réclamer que des réparations civiles (dommages, remboursements).</li>
+                  <li>Le Juge ne peut prononcer de peine privative de liberté sans réquisition expresse du Ministère Public.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Avocat fautif : avertissement, puis 1 000 € et suspension 72 h en récidive. Jugement illégal annulable en appel.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=104" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°115</span>
+                <span class="law-title">Loi relative au cumul des peines</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Infractions distinctes dans un même jugement : prison cumulée jusqu&#x27;au plafond de 10 ans poliens (30 jours IRL) ; amendes et dédommagements cumulés sans plafond.</li>
+                  <li>Un seul acte constituant plusieurs infractions (concours) : seule la peine la plus lourde s&#x27;applique.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Plafond de 30 jours IRL par jugement (cumul sans plafond entre procès successifs).</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=115" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°88</span>
+                <span class="law-title">Loi relative à la délibération judiciaire</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Seul le Juge ayant conduit les débats peut rendre le jugement ; en cas d&#x27;impossibilité définitive, reprise ab initio obligatoire devant un nouveau Juge.</li>
+                  <li>Délai maximum de délibéré : 12 mois poliens (3 jours réels) après la clôture des débats.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Nullité obligatoire du jugement illégal ; abandon sans motif : 1 000 € d&#x27;amende, 12 h de prison et avertissement.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=88" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°95</span>
+                <span class="law-title">Loi relative à la récusation</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Permet d&#x27;écarter un Juge, Juge Suprême, Procureur/Substitut ou Juré en cas de lien personnel, intérêt au litige, prise de position publique ou rôle préalable.</li>
+                  <li>Doit être soulevée avant toute défense au fond ; suspend la procédure pendant l&#x27;examen.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Récusation abusive : 500 € d&#x27;amende. Refus de déport d&#x27;un magistrat : avertissement ou suspension temporaire.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=95" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°96</span>
+                <span class="law-title">Loi relative à la réouverture des débats</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Possible uniquement en phase de délibéré, pour demande non traitée ou fait nouveau postérieur à l&#x27;audience (limité à 2 réouvertures max).</li>
+                  <li>Seul le Juge chargé de l&#x27;affaire décide (obligatoire si changement de juge en délibéré).</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Annulation du jugement et poursuites disciplinaires en cas de réouverture abusive.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=96" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°98</span>
+                <span class="law-title">Loi relative aux irrégularités juridiques</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Distingue vice de forme (rédaction/mentions d&#x27;un acte) et vice de procédure (délais, droits de la défense).</li>
+                  <li>Doit être soulevé avant toute défense au fond (sauf vice d&#x27;ordre public, relevable d&#x27;office par le Juge).</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Nullité partielle ou totale (non-lieu/acquittement). Vice soulevé abusivement : 500 € d&#x27;amende.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=98" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°99</span>
+                <span class="law-title">Loi relative aux procédures d’Appel</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Délai impératif de 12 mois poliens (3 jours IRL) à compter du jugement via le bouton d&#x27;Appel sur la décision ; porté devant le Juge Suprême.</li>
+                  <li>Aucune nouvelle demande ni nouvelle preuve (sauf impossibilité prouvée en première instance).</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Appel abusif ou dilatoire : 500 € d&#x27;amende + dépens.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=99" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°89</span>
+                <span class="law-title">Loi relative à la jurisprudence</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Source de droit secondaire basée sur les jugements définitifs ; ne prime jamais sur la loi écrite.</li>
+                  <li>Un avocat ou un juge qui invoque une jurisprudence doit obligatoirement citer le numéro d&#x27;affaire et la date du jugement.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Invocation inopérante sans références ; défaut de motivation contestable en Appel.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=89" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°93</span>
+                <span class="law-title">Loi relative à la présomption d&#x27;innocence</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Tout pol est présumé innocent jusqu&#x27;à décision de justice définitive (délai d&#x27;appel expiré ou arrêt d&#x27;appel rendu) ; le doute profite toujours à l&#x27;accusé.</li>
+                  <li>Interdit aux organes de presse, écrivains et citoyens de présenter publiquement un accusé comme coupable avant jugement définitif.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Publication fautive : 2 000 € de dommages et intérêts + rectificatif obligatoire (doublé en cas de refus).</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=93" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°97</span>
+                <span class="law-title">Loi relative aux témoignages judiciaires</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Seul le Juge convoque un témoin ; un témoignage seul ne suffit jamais à condamner sans élément corroborant.</li>
+                  <li>Nul n&#x27;est tenu de s&#x27;auto-incriminer ni de témoigner contre son lien d&#x27;âme ; anonymisation possible.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Refus de témoigner : 300 €. Faux témoignage : 1 000 € + 12 h prison (2 000 € + 24 h si condamnation injuste d&#x27;un tiers).</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=97" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°67</span>
+                <span class="law-title">Loi relative à la corruption</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Interdiction absolue de tout arrangement, cadeau, argent ou faveur envers un magistrat, juré, politicien ou ministre.</li>
+                  <li>Interdiction d&#x27;acheter des parrainages (pour devenir juge ou substitut) ou des voix électorales.</li>
+                  <li>Interdiction de promettre des gains en pièces d&#x27;or ou richesse personnelle dans un programme électoral.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Jusqu&#x27;à 10 h IRL de prison (50 j), 1 000 € d&#x27;amende, dédommagement et retrait des diplômes Droit / Magistrature / SciPol.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=67" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code J • Loi n°105</span>
+                <span class="law-title">Loi relative aux interdictions d&#x27;exercice définitives</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Toute condamnation interdit d&#x27;occuper un poste judiciaire (hors avocat), exécutif ou politique.</li>
+                  <li>Demande unique de réhabilitation possible après 30 ans poliens (90 jours IRL) auprès du Président de l&#x27;Hémicycle (réponse sous 72 h).</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Exercice interdit malgré condamnation : 1 500 € d&#x27;amende, licenciement judiciaire et retrait des diplômes concernés.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=105" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code E • Loi n°77</span>
+                <span class="law-title">Loi relative à l’inactivité des fonctionnaires de l’État</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Concerne tout métier rémunéré automatiquement par la Caisse d&#x27;État (justice, police, pompiers, inspecteur fiscal, services publics…).</li>
+                  <li>En cas de courrier d&#x27;avertissement officiel (Ministre des Finances, Juge Suprême, Procureur/Substitut), délai légal strict de 72 h pour répondre ou justifier.</li>
+                  <li>Disposition spéciale Journaliste &amp; Écrivain : réputé inactif si aucune publication pendant 10 ans poliens (30 jours IRL) sans justification.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Remboursement jusqu&#x27;à 3 ans (9 j IRL) de salaires, jusqu&#x27;à 5 000 € d&#x27;amende et retrait du diplôme en cas de récidive.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=77" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code A • Loi n°68</span>
+                <span class="law-title">Loi relative aux mariages et divorces</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Un contrat de mariage peut être rédigé par messagerie ; le juge doit s&#x27;y référer en cas de divorce.</li>
+                  <li>Divorce à l&#x27;amiable : déclaration commune et partage des frais 50/50.</li>
+                  <li>Divorce pour faute : infidélité, injures/violences morales, négligence ou abandon familial.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Application du contrat de mariage ou dédommagement du préjudice + 1 000 € d&#x27;amende si injures/violences verbales.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=68" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Code A • Loi n°69</span>
+                <span class="law-title">Loi relative à la filiation, l&#x27;adoption et à la responsabilité parentale</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Reconnaissance d&#x27;enfant par instruction judiciaire ; le juge peut ordonner un test de paternité en cas de contestation.</li>
+                  <li>Adoption d&#x27;un orphelin : majeur, min. 5 000 € de ressources, max 3 adoptions/mandat (sauf &gt; 10 enfants à l&#x27;orphelinat).</li>
+                  <li>Déchéance d&#x27;autorité parentale possible par jugement en cas d&#x27;abandon, condamnation grave ou maltraitance non corrigée sous 48 h.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Déchéance des droits parentaux et interdiction d&#x27;adopter pendant 5 ans (15 jours IRL).</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=69" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <details class="law-card">
+            <summary>
+              <span class="law-summary-left">
+                <span class="law-code">Constitution • Loi n°1</span>
+                <span class="law-title">Constitution de Stereopoly</span>
+              </span>
+              <span class="law-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+            </summary>
+            <div class="law-body">
+              <ul class="law-points">
+                  <li>Loi suprême de la Ville-État : séparation stricte et non-cumul des pouvoirs législatif, exécutif et judiciaire.</li>
+                  <li>Le territoire appartient à l&#x27;État de façon inaliénable ; les citoyens achètent ou louent leur maison avec usufruit/location du terrain.</li>
+                  <li>Définit les hiérarchies législative (Politicien 1 voix, Député 2 voix, Sénateur 3 voix), exécutive (Président élu 5 ans, Ministres) et judiciaire (Avocat, Juge, Juge Suprême, Ministère Public).</li>
+                  <li>Garantit droits fondamentaux, propriété (indemnité juste en cas d&#x27;utilité publique) et procès équitable.</li>
+              </ul>
+              <div class="law-foot">
+                <span class="law-penalty"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> <span>Peines max : Nullité de toute loi ou mesure contraire ; déchéance des mandats en cas de cumul illégal.</span></span>
+                <a class="law-link" href="https://stereopoly.fr/jeu.php?p=tribunal&amp;loi=1" target="_blank" rel="noopener noreferrer">Texte officiel sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="content-card" id="memo">
+        <h2><span class="step-num">8</span> Fiche mémo - Juge</h2>
+        <table class="memo-table">
+          <tbody>
+            <tr>
+              <th scope="row">Métier</th>
+              <td><strong>Juge</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">Catégorie</th>
+              <td><a href="../index.html#cat-justice">Métiers de la Justice</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Secteur</th>
+              <td><span class="badge badge-public">Secteur public</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Rémunération</th>
+              <td>500/jour minimum</td>
+            </tr>
+            <tr>
+              <th scope="row">Diplôme &amp; prérequis</th>
+              <td>Études de Droit (MJ)<br>+ Études de Spécialisation en Magistrature (MJ)</td>
+            </tr>
+            <tr>
+              <th scope="row">Niveau d'accès</th>
+              <td>Diplôme principal (MJ) + Spécialisation</td>
+            </tr>
+            <tr>
+              <th scope="row">Qualités clés</th>
+              <td>Impartialité, maîtrise du droit polien, rigueur rédactionnelle, autorité sereine</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </article>
+
+    <aside class="tutorial-sidebar" aria-label="Sommaire et prérequis du métier">
+      <div class="side-card">
+        <h3>Sommaire du tutoriel</h3>
+        <ul class="toc-list">
+          <li><a href="#presentation">1. Présentation &amp; rôle</a></li>
+          <li><a href="#prerequis">2. Diplôme &amp; prérequis</a></li>
+          <li><a href="#demarrer">3. Comment démarrer</a></li>
+          <li><a href="#missions">4. Missions au quotidien</a></li>
+          <li><a href="#progression">5. Rentabilité &amp; évolution</a></li>
+          <li><a href="#conseils">6. Bonnes pratiques</a></li>
+          <li><a href="#lois">7. Lois à connaître (20)</a></li>
+          <li><a href="#memo">8. Fiche mémo</a></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h3>Diplôme &amp; Prérequis</h3>
+        <div class="diploma-side-box">
+          <span class="label">Diplôme requis</span>
+          <span class="value">Études de Droit (MJ)</span>
+        </div>
+        <div class="diploma-side-box">
+          <span class="label">Spécialisation obligatoire</span>
+          <span class="value">Études de Spécialisation en Magistrature (MJ)</span>
+        </div>
+        <div class="diploma-side-box">
+          <span class="label">Niveau d'accès</span>
+          <span class="value">Diplôme principal (MJ) + Spécialisation</span>
+        </div>
+        <div class="diploma-side-box">
+          <span class="label">Rémunération</span>
+          <span class="value">500/jour minimum</span>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h3>Autres métiers - Justice</h3>
+        <ul class="related-list">
+          <li><a href="avocat.html"><span>Avocat</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+        </ul>
+      </div>
+
+
+      <div class="side-card">
+        <a class="btn btn-outline" style="width: 100%;" href="../index.html#repertoire"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> Tous les métiers</a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand"><img class="footer-logo" src="../assets/logo.jpg" alt="" width="22" height="22"> Stéréopoly - Guide des Métiers</div>
+        <p class="footer-note">Guide communautaire indépendant des 28 métiers, diplômes et lois officielles de Stéréopoly.</p>
+      </div>
+      <nav class="footer-links" aria-label="Navigation pied de page">
+        <a href="../index.html#repertoire">Tous les métiers</a>
+        <a href="../index.html#cat-sans-diplome">Métiers sans diplôme</a>
+        <a href="https://stereopoly.fr" target="_blank" rel="noopener noreferrer">Jouer sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../js/app.js"></script>
+</body>
+</html>

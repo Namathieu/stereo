@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Stéréopoly - Guide &amp; Répertoire des Métiers</title>
+  <meta name="description" content="Répertoire complet des 28 métiers de Stéréopoly : diplômes requis, prérequis, missions, rémunérations, bonnes pratiques et lois officielles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="apple-touch-icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function(){var t=localStorage.getItem("stereopoly-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo.jpg" alt="" width="34" height="34">
+        <span>
+          Stéréopoly Métiers
+          <span class="brand-sub">Guide &amp; Répertoire</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a class="nav-link is-active" href="index.html#repertoire">Répertoire</a>
+        <a class="nav-link nav-hide-sm" href="index.html#cat-sans-diplome">Sans diplôme</a>
+        <a class="nav-link nav-external" href="https://stereopoly.fr" target="_blank" rel="noopener noreferrer">stereopoly.fr <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le thème clair ou sombre" title="Changer de thème">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-copy">
+            <div class="hero-eyebrow">Guide des carrières • Stéréopoly</div>
+            <h1>Répertoire complet des métiers de Stéréopoly</h1>
+            <p class="hero-lead">
+              Consultez le guide détaillé de chaque profession : diplômes et spécialisations exigés, étapes de démarrage, missions quotidiennes, rémunération et cadre légal applicable.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#repertoire">Explorer les métiers <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+            <a class="btn btn-secondary" href="#cat-sans-diplome">Débuter sans diplôme</a>
+          </div>
+        </div>
+
+        <div class="hero-metrics" aria-label="Indicateurs du répertoire">
+          <div class="metric-item">
+            <span class="metric-value">28</span>
+            <span class="metric-label">Métiers documentés</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">8</span>
+            <span class="metric-label">Domaines professionnels</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">5</span>
+            <span class="metric-label">Accessibles sans diplôme</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">44</span>
+            <span class="metric-label">Lois officielles analysées</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="main-section" id="repertoire">
+      <div class="container">
+        <div class="directory-controls" role="region" aria-label="Recherche et filtres des métiers">
+          <div class="controls-row">
+            <div class="search-wrap">
+              <label class="sr-only" for="job-search">Rechercher un métier, un diplôme ou un secteur</label>
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input class="search-input" id="job-search" type="search" placeholder="Rechercher un métier, un diplôme (SciLog, Hosto…), un secteur…" autocomplete="off">
+              <button class="search-clear" id="search-clear" type="button" aria-label="Effacer la recherche"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+            </div>
+            <div class="quick-filters" role="group" aria-label="Filtres rapides">
+              <button class="quick-chip is-active" type="button" data-quick="all" aria-pressed="true">Tous</button>
+              <button class="quick-chip" type="button" data-quick="no-diploma" aria-pressed="false">Sans diplôme</button>
+              <button class="quick-chip" type="button" data-quick="public" aria-pressed="false">Secteur public</button>
+              <button class="quick-chip" type="button" data-quick="prive" aria-pressed="false">Secteur privé</button>
+              <button class="quick-chip" type="button" data-quick="spec" aria-pressed="false">Avec spécialisation</button>
+            </div>
+          </div>
+
+          <div class="controls-divider" aria-hidden="true"></div>
+
+          <div class="category-tabs" role="group" aria-label="Filtrer par domaine professionnel">
+            <button class="cat-tab is-active" type="button" data-cat="all" aria-pressed="true">Tous <span class="cat-tab-count">28</span></button>
+            <button class="cat-tab" type="button" data-cat="sans-diplome" aria-pressed="false">Sans diplôme <span class="cat-tab-count">4</span></button>
+            <button class="cat-tab" type="button" data-cat="justice" aria-pressed="false">Justice <span class="cat-tab-count">2</span></button>
+            <button class="cat-tab" type="button" data-cat="sante" aria-pressed="false">Santé <span class="cat-tab-count">3</span></button>
+            <button class="cat-tab" type="button" data-cat="securite" aria-pressed="false">Sécurité <span class="cat-tab-count">4</span></button>
+            <button class="cat-tab" type="button" data-cat="vente" aria-pressed="false">Vente &amp; Artisanat <span class="cat-tab-count">6</span></button>
+            <button class="cat-tab" type="button" data-cat="finances" aria-pressed="false">Finances <span class="cat-tab-count">2</span></button>
+            <button class="cat-tab" type="button" data-cat="service" aria-pressed="false">Service <span class="cat-tab-count">2</span></button>
+            <button class="cat-tab" type="button" data-cat="autres" aria-pressed="false">Autres métiers <span class="cat-tab-count">5</span></button>
+          </div>
+        </div>
+
+        <div class="results-summary">
+          <span id="results-count">Affichage des <strong>28 métiers</strong> répartis en 8 domaines</span>
+          <button class="reset-link" id="reset-filters" type="button">Réinitialiser les filtres</button>
+        </div>
+
+        <div class="empty-state" id="empty-state" role="status">
+          <h3>Aucun métier ne correspond à votre recherche</h3>
+          <p>Essayez un autre mot-clé ou réinitialisez les filtres actifs pour afficher l'ensemble du répertoire.</p>
+          <button class="btn btn-secondary" id="empty-reset" type="button">Afficher tous les métiers</button>
+        </div>
+
+        <div class="categories-stack">
+        <section class="category-block theme-sans-diplome" data-cat="sans-diplome" id="cat-sans-diplome">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+                <h2>Métiers sans diplôme</h2>
+              </div>
+              <span class="category-count">4 métiers</span>
+            </div>
+            <p class="category-desc">Idéaux pour débuter votre vie sur Stéréopoly immédiatement et gagner vos premiers revenus sans passer par l&#x27;université.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-sans-diplome" data-sector="prive" data-diploma="none" data-spec="no" data-search="Foodtrucker Vous parcourez la ville à bord de votre camion-cuisine à la recherche de clients. Vous proposez des spécialités maison, de la street food exotique au burger gourmet. Votre succès dépend des plats que vous vendez, et de votre réputation auprès des citoyens. Aucun diplôme requis  Secteur privé  Métiers sans diplôme">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/foodtrucker.html">Foodtrucker</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous parcourez la ville à bord de votre camion-cuisine à la recherche de clients. Vous proposez des spécialités maison, de la street food exotique au burger gourmet. Votre succès dépend des plats que vous vendez, et de votre réputation auprès des citoyens.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Accès :</strong> Aucun diplôme requis</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-sans-diplome" data-sector="prive" data-diploma="none" data-spec="no" data-search="Facteur Vous distribuez lettres et petits sourires dans tous les quartiers, et vendez les timbres nécessaires à chaque envoi postal. Votre sens de l’orientation et votre ponctualité vous rendent indispensable. Aucun diplôme requis  Secteur privé Min. 100/jour Métiers sans diplôme">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/facteur.html">Facteur</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span><span class="badge badge-salary">Min. 100/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous distribuez lettres et petits sourires dans tous les quartiers, et vendez les timbres nécessaires à chaque envoi postal. Votre sens de l’orientation et votre ponctualité vous rendent indispensable.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Accès :</strong> Aucun diplôme requis</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-sans-diplome" data-sector="prive" data-diploma="none" data-spec="no" data-search="Éboueur Vous collectez, trierez et recyclez les déchets de la Ville pour réguler son niveau de pollution. Votre travail garantit la propreté et la salubrité des rues, et la santé globale de sa population. Aucun diplôme requis  Secteur privé Min. 250/jour Métiers sans diplôme">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.55-.89 1.78 1.78 0 0 0 .003-1.78l-1.5-2.6"/><path d="m14 16-3 3 3 3"/><path d="M8.293 13.596 7.196 9.5 3.1 10.598"/><path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"/><path d="m13.378 9.633 4.096 1.098 1.097-4.096"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/eboueur.html">Éboueur</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span><span class="badge badge-salary">Min. 250/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous collectez, trierez et recyclez les déchets de la Ville pour réguler son niveau de pollution. Votre travail garantit la propreté et la salubrité des rues, et la santé globale de sa population.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Accès :</strong> Aucun diplôme requis</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 3 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-sans-diplome" data-sector="prive" data-diploma="none" data-spec="no" data-search="Livreur Vous assurez la livraison rapide et fiable de colis individuels ou d&#x27;entreprises qui vous emploient. Votre qualité de service fidélise les expéditeurs et les destinataires. Aucun diplôme requis  Secteur privé  Métiers sans diplôme">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/livreur.html">Livreur</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous assurez la livraison rapide et fiable de colis individuels ou d&#x27;entreprises qui vous emploient. Votre qualité de service fidélise les expéditeurs et les destinataires.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Accès :</strong> Aucun diplôme requis</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="category-block theme-justice" data-cat="justice" id="cat-justice">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+                <h2>Métiers de la Justice</h2>
+              </div>
+              <span class="category-count">2 métiers</span>
+            </div>
+            <p class="category-desc">Défendez les citoyens ou rendez des jugements impartiaux au cœur du système judiciaire polien.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-justice" data-sector="prive" data-diploma="required" data-spec="no" data-search="Avocat Vous défendez ou conseillez vos clients devant les tribunaux et en consultation. Recherche juridique, rédaction d’actes et plaidoiries font partie de votre tâche. Votre éloquence et votre stratégie sont vos meilleurs atouts. Études de Droit (MJ)  Secteur privé  Métiers de la Justice">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/avocat.html">Avocat</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous défendez ou conseillez vos clients devant les tribunaux et en consultation. Recherche juridique, rédaction d’actes et plaidoiries font partie de votre tâche. Votre éloquence et votre stratégie sont vos meilleurs atouts.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études de Droit (MJ)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 13 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-justice" data-sector="public" data-diploma="required" data-spec="yes" data-search="Juge Vous présidez des audiences et tranchez les litiges en appliquant la loi. Vous écoutez attentivement les plaidoiries et rédigez des décisions motivées. Votre impartialité et votre connaissance du droit polien sont cruciales. Études de Droit (MJ) Études de Spécialisation en Magistrature (MJ) Secteur public Min. 500/jour Métiers de la Justice">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/juge.html">Juge</a></h3>
+                <div class="badge-row"><span class="badge badge-public">Secteur public</span><span class="badge badge-salary">Min. 500/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous présidez des audiences et tranchez les litiges en appliquant la loi. Vous écoutez attentivement les plaidoiries et rédigez des décisions motivées. Votre impartialité et votre connaissance du droit polien sont cruciales.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études de Droit (MJ)<br><span class="job-spec-inline">+ Études de Spécialisation en Magistrature (MJ)</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 20 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="category-block theme-sante" data-cat="sante" id="cat-sante">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></span>
+                <h2>Métiers de la Santé</h2>
+              </div>
+              <span class="category-count">3 métiers</span>
+            </div>
+            <p class="category-desc">Soignez les maux du corps et de l&#x27;esprit, en cabinet privé ou au bloc opératoire.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-sante" data-sector="prive" data-diploma="required" data-spec="no" data-search="Médecin Vous accueillez vos patients dans votre cabinet ou à l’hôpital pour soigner leurs maux. Diagnostic, prescription et réconfort font partie de votre quotidien. Vous jonglez entre urgences, visites régulières et dossiers administratifs. Études en Médecine (Hosto)  Secteur privé  Métiers de la Santé">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/medecin.html">Médecin</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous accueillez vos patients dans votre cabinet ou à l’hôpital pour soigner leurs maux. Diagnostic, prescription et réconfort font partie de votre quotidien. Vous jonglez entre urgences, visites régulières et dossiers administratifs.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Médecine (Hosto)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-sante" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Chirurgien Vous réalisez des interventions chirurgicales pour traiter maladies, blessures et malformations. Vous planifiez chaque opération, préparez le bloc et coordonnez l’équipe soignante. Précision, endurance et sang-froid sont indispensables lors de gestes délicats. Votre expertise technique et votre sens des responsabilités contribuent à sauver des vies. Études en Médecine (Hosto) Études de Spécialisation en Médecine Chirurgicale (Hosto) Secteur privé  Métiers de la Santé">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/chirurgien.html">Chirurgien</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous réalisez des interventions chirurgicales pour traiter maladies, blessures et malformations. Vous planifiez chaque opération, préparez le bloc et coordonnez l’équipe soignante. Précision, endurance et sang-froid sont indispensables lors de gestes délicats. Votre expertise technique et votre sens des responsabilités contribuent à sauver des vies.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Médecine (Hosto)<br><span class="job-spec-inline">+ Études de Spécialisation en Médecine Chirurgicale (Hosto)</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-sante" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Psychiatre Vous accompagnez vos clients dans l’exploration de leurs émotions et comportements. Vous réalisez des entretiens, tests et bilans pour poser un diagnostic psychiatrique. Vous proposez des stratégies de coping et un suivi thérapeutique adapté à chaque profil. Votre écoute, votre empathie et votre rigueur méthodologique sont essentielles. Études en Médecine (Hosto) Études de Spécialisation en Médecine Psychiatrique (Hosto) Secteur privé  Métiers de la Santé">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/psychiatre.html">Psychiatre</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous accompagnez vos clients dans l’exploration de leurs émotions et comportements. Vous réalisez des entretiens, tests et bilans pour poser un diagnostic psychiatrique. Vous proposez des stratégies de coping et un suivi thérapeutique adapté à chaque profil. Votre écoute, votre empathie et votre rigueur méthodologique sont essentielles.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Médecine (Hosto)<br><span class="job-spec-inline">+ Études de Spécialisation en Médecine Psychiatrique (Hosto)</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="category-block theme-securite" data-cat="securite" id="cat-securite">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+                <h2>Métiers de la Sécurité</h2>
+              </div>
+              <span class="category-count">4 métiers</span>
+            </div>
+            <p class="category-desc">Protégez la population, intervenez sur les urgences et menez les enquêtes qui maintiennent l&#x27;ordre en ville.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-securite" data-sector="public" data-diploma="required" data-spec="no" data-search="Policier Vous veillez à la sécurité publique et intervenez en cas d’incident. Patrouilles, enquêtes et médiation de voisinage jalonnent vos journées. Votre métier demande sang-froid, rigueur et sens de la justice. Vous gérez également les entrées et sorties de prison. Études en Sciences et Logistiques (SciLog)  Secteur public Min. 300/jour Métiers de la Sécurité">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/policier.html">Policier</a></h3>
+                <div class="badge-row"><span class="badge badge-public">Secteur public</span><span class="badge badge-salary">Min. 300/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous veillez à la sécurité publique et intervenez en cas d’incident. Patrouilles, enquêtes et médiation de voisinage jalonnent vos journées. Votre métier demande sang-froid, rigueur et sens de la justice. Vous gérez également les entrées et sorties de prison.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Sciences et Logistiques (SciLog)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 9 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-securite" data-sector="public" data-diploma="required" data-spec="no" data-search="Pompier Vous intervenez sur les incendies, les accidents et les secours d’urgence. Courage, esprit d’équipe et rapidité d’action sont vos maîtres-mots. Études en Sciences et Logistiques (SciLog)  Secteur public Min. 300/jour Métiers de la Sécurité">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/pompier.html">Pompier</a></h3>
+                <div class="badge-row"><span class="badge badge-public">Secteur public</span><span class="badge badge-salary">Min. 300/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous intervenez sur les incendies, les accidents et les secours d’urgence. Courage, esprit d’équipe et rapidité d’action sont vos maîtres-mots.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Sciences et Logistiques (SciLog)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-securite" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Détective Vous menez des enquêtes privées ou judiciaires pour résoudre mystères et litiges. Filatures, interrogatoires et déductions sont vos missions. Discrétion, sens de l’observation et ténacité sont vos armes principales. Études en Sciences et Logistiques (SciLog) Études de Spécialisation en Logistique Appliquée (SciLog) Secteur privé  Métiers de la Sécurité">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/detective.html">Détective</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous menez des enquêtes privées ou judiciaires pour résoudre mystères et litiges. Filatures, interrogatoires et déductions sont vos missions. Discrétion, sens de l’observation et ténacité sont vos armes principales.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Sciences et Logistiques (SciLog)<br><span class="job-spec-inline">+ Études de Spécialisation en Logistique Appliquée (SciLog)</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 6 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-securite" data-sector="public" data-diploma="required" data-spec="yes" data-search="Inspecteur de police Vous veillez à la sécurité publique et intervenez en cas d’incident. Patrouilles, enquêtes et médiation de voisinage jalonnent vos journées. Votre métier demande sang-froid, rigueur et sens de la justice. Vous gérez également les entrées et sorties de prison. Vous supervisez les agents de police. Études en Sciences et Logistiques (SciLog) Études de Spécialisation en Criminalistique Secteur public Min. 425/jour Métiers de la Sécurité">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/inspecteur-de-police.html">Inspecteur de police</a></h3>
+                <div class="badge-row"><span class="badge badge-public">Secteur public</span><span class="badge badge-salary">Min. 425/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous veillez à la sécurité publique et intervenez en cas d’incident. Patrouilles, enquêtes et médiation de voisinage jalonnent vos journées. Votre métier demande sang-froid, rigueur et sens de la justice. Vous gérez également les entrées et sorties de prison. Vous supervisez les agents de police.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Sciences et Logistiques (SciLog)<br><span class="job-spec-inline">+ Études de Spécialisation en Criminalistique</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 9 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="category-block theme-vente" data-cat="vente" id="cat-vente">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+                <h2>Métiers de la Vente</h2>
+              </div>
+              <span class="category-count">6 métiers</span>
+            </div>
+            <p class="category-desc">Tenez boutique, créez des biens ou sublimez les citoyens grâce à votre savoir-faire commercial et artistique.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-vente" data-sector="prive" data-diploma="required" data-spec="no" data-search="Commerçant Vous gérez une grande surface : achats, ventes, merchandising et relation client. Vous adaptez votre stock aux tendances et aux besoins de la clientèle. Votre convivialité et votre sens de l’écoute font revenir les acheteurs. Études en Art et Vente (VenArt)  Secteur privé  Métiers de la Vente">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/commercant.html">Commerçant</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous gérez une grande surface : achats, ventes, merchandising et relation client. Vous adaptez votre stock aux tendances et aux besoins de la clientèle. Votre convivialité et votre sens de l’écoute font revenir les acheteurs.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Art et Vente (VenArt)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 6 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-vente" data-sector="prive" data-diploma="required" data-spec="no" data-search="Artisan Vous fabriquez, réparez et vendez dans votre boutique des objets pour les maisons : meubles, décoration, électroménagers, etc. Votre savoir-faire vous rend unique et fait votre renommée. Qualité et minutie définissent également votre réputation. Études en Art et Vente (VenArt)  Secteur privé  Métiers de la Vente">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/artisan.html">Artisan</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous fabriquez, réparez et vendez dans votre boutique des objets pour les maisons : meubles, décoration, électroménagers, etc. Votre savoir-faire vous rend unique et fait votre renommée. Qualité et minutie définissent également votre réputation.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Art et Vente (VenArt)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-vente" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Styliste Vous imaginez et dessinez des tenues à la mode pour vos clients ou votre marque. Croquis, choix de tissus et essayages ponctuent votre création. Votre sens de l’esthétique et votre originalité font votre renommée. Études en Art et Vente (VenArt) Études de Spécialisation en Stylisme Secteur privé  Métiers de la Vente">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/styliste.html">Styliste</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous imaginez et dessinez des tenues à la mode pour vos clients ou votre marque. Croquis, choix de tissus et essayages ponctuent votre création. Votre sens de l’esthétique et votre originalité font votre renommée.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Art et Vente (VenArt)<br><span class="job-spec-inline">+ Études de Spécialisation en Stylisme</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-vente" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Coiffeur Vous accueillez vos clients pour couper, colorer et coiffer leurs cheveux. Diagnostic capillaire, conseils personnalisés et coups de ciseaux sont vos outils. Votre créativité et votre dextérité font votre renommée. Études en Art et Vente (VenArt) Études de Spécialisation en Coiffure Secteur privé  Métiers de la Vente">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/coiffeur.html">Coiffeur</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous accueillez vos clients pour couper, colorer et coiffer leurs cheveux. Diagnostic capillaire, conseils personnalisés et coups de ciseaux sont vos outils. Votre créativité et votre dextérité font votre renommée.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Art et Vente (VenArt)<br><span class="job-spec-inline">+ Études de Spécialisation en Coiffure</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-vente" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Esthéticien Vous vous occupez des soins du corps, de la manucure/pédicure, des soins du visage, du bien-être de vos clients et de leur apparence. Vous êtes également formé(e) en qualité de tatoueur. Études en Art et Vente (VenArt) Études en Esthétique et Tatouage Secteur privé  Métiers de la Vente">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/estheticien.html">Esthéticien</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous vous occupez des soins du corps, de la manucure/pédicure, des soins du visage, du bien-être de vos clients et de leur apparence. Vous êtes également formé(e) en qualité de tatoueur.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Art et Vente (VenArt)<br><span class="job-spec-inline">+ Études en Esthétique et Tatouage</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-vente" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Animaliste L&#x27;animaliste tient sa propre animalerie dans laquelle il crée et vend des animaux (domestiques, de ferme, NAC ou sauvages), de la nourriture animale et des accessoires. Études en Art et Vente (VenArt) Études de Spécialisation en Animalerie Secteur privé  Métiers de la Vente">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/animaliste.html">Animaliste</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">L&#x27;animaliste tient sa propre animalerie dans laquelle il crée et vend des animaux (domestiques, de ferme, NAC ou sauvages), de la nourriture animale et des accessoires.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Art et Vente (VenArt)<br><span class="job-spec-inline">+ Études de Spécialisation en Animalerie</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="category-block theme-finances" data-cat="finances" id="cat-finances">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span>
+                <h2>Métiers des Finances</h2>
+              </div>
+              <span class="category-count">2 métiers</span>
+            </div>
+            <p class="category-desc">Pilotez l&#x27;économie polienne, accompagnez l&#x27;épargne ou veillez à l&#x27;équilibre fiscal de la Nation.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-finances" data-sector="prive" data-diploma="required" data-spec="no" data-search="Banquier Vous conseillez les clients sur leurs placements, crédits et gestion de compte. Analyse financière, négociation de taux et suivi de portefeuille sont votre quotidien. Discrétion et sens du service renforcent la confiance de votre clientèle. Études d’Économie et Finances (Fineco)  Secteur privé  Métiers des Finances">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/banquier.html">Banquier</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous conseillez les clients sur leurs placements, crédits et gestion de compte. Analyse financière, négociation de taux et suivi de portefeuille sont votre quotidien. Discrétion et sens du service renforcent la confiance de votre clientèle.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études d’Économie et Finances (Fineco)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-finances" data-sector="public" data-diploma="required" data-spec="yes" data-search="Inspecteur Fiscal Vous vérifiez la conformité des déclarations d’impôts des particuliers et des entreprises. Contrôles, audits et redressements peuvent être au programme. Rigueur et discrétion sont indispensables pour exercer votre mission. Vous participez à la survie économique de la Nation. Études d’Économie et Finances (Fineco) Études de Spécialisation en Fiscalité (Fineco) Secteur public Min. 250/jour Métiers des Finances">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/inspecteur-fiscal.html">Inspecteur Fiscal</a></h3>
+                <div class="badge-row"><span class="badge badge-public">Secteur public</span><span class="badge badge-salary">Min. 250/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous vérifiez la conformité des déclarations d’impôts des particuliers et des entreprises. Contrôles, audits et redressements peuvent être au programme. Rigueur et discrétion sont indispensables pour exercer votre mission. Vous participez à la survie économique de la Nation.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études d’Économie et Finances (Fineco)<br><span class="job-spec-inline">+ Études de Spécialisation en Fiscalité (Fineco)</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 6 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="category-block theme-service" data-cat="service" id="cat-service">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08v0c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/></svg></span>
+                <h2>Métiers de Service</h2>
+              </div>
+              <span class="category-count">2 métiers</span>
+            </div>
+            <p class="category-desc">Accompagnez directement les citoyens dans leur forme physique, leur autonomie et leur bien-être quotidien.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-service" data-sector="prive" data-diploma="required" data-spec="no" data-search="Coach sportif Vous élaborez et animez des séances d’entraînement personnalisées pour vos clients. Vous évaluez leur condition physique et adaptez les exercices à leurs objectifs. Vous motivez et conseillez sur la nutrition et la récupération pour optimiser les résultats. Votre énergie, votre pédagogie et votre suivi régulier font la différence. Études en Sports et Loisirs (Sporlo)  Secteur privé  Métiers de Service">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/coach-sportif.html">Coach sportif</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous élaborez et animez des séances d’entraînement personnalisées pour vos clients. Vous évaluez leur condition physique et adaptez les exercices à leurs objectifs. Vous motivez et conseillez sur la nutrition et la récupération pour optimiser les résultats. Votre énergie, votre pédagogie et votre suivi régulier font la différence.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Sports et Loisirs (Sporlo)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-service" data-sector="prive" data-diploma="none" data-spec="no" data-search="Assistant de vie Prenez soin des citoyens pendant qu&#x27;ils n&#x27;en sont pas capables : alimentation, hygiène, santé. Vous fixez vos honoraires quotidiens et gérez jusqu&#x27;à 5 clients simultanément. Aidez les autres à vivre en toute sérénité, devenez assistant-e de vie ! Aucun diplôme requis  Secteur privé  Métiers de Service">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08v0c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/assistant-de-vie.html">Assistant de vie</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Prenez soin des citoyens pendant qu&#x27;ils n&#x27;en sont pas capables : alimentation, hygiène, santé. Vous fixez vos honoraires quotidiens et gérez jusqu&#x27;à 5 clients simultanément. Aidez les autres à vivre en toute sérénité, devenez assistant-e de vie !</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Accès :</strong> Aucun diplôme requis</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="category-block theme-autres" data-cat="autres" id="cat-autres">
+          <div class="category-heading">
+            <div class="category-title-row">
+              <div class="category-title-group">
+                <span class="category-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span>
+                <h2>Autres métiers</h2>
+              </div>
+              <span class="category-count">5 métiers</span>
+            </div>
+            <p class="category-desc">Politique, presse, littérature, immobilier et divertissement : des carrières variées qui animent toute la société.</p>
+          </div>
+          <div class="cards-grid">
+          <article class="job-card theme-autres" data-sector="public" data-diploma="required" data-spec="no" data-search="Politicien Vous défendez des idées et portez la voix de vos électeurs à l’Assemblée Nationale. Discours, votes et négociations rythment votre vie publique. Votre crédibilité repose sur votre programme ou celui de votre parti, et sur votre capacité à convaincre. Études en Sciences Politiques (SciPol)  Secteur public Min. 200/jour Autres métiers">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/politicien.html">Politicien</a></h3>
+                <div class="badge-row"><span class="badge badge-public">Secteur public</span><span class="badge badge-salary">Min. 200/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous défendez des idées et portez la voix de vos électeurs à l’Assemblée Nationale. Discours, votes et négociations rythment votre vie publique. Votre crédibilité repose sur votre programme ou celui de votre parti, et sur votre capacité à convaincre.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Sciences Politiques (SciPol)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 11 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-autres" data-sector="prive" data-diploma="required" data-spec="no" data-search="Journaliste Vous enquêtez, rédigez et diffusez des informations sur tous les sujets d’actualité. Reportages, interviews et vérification des sources remplissent vos journées. Votre crédibilité repose sur la fiabilité et l’objectivité de vos articles. Fondez votre propre journal ou rejoignez la rédaction d&#x27;une gazette déjà existante. Études en Communication et Lettres (LetCom)  Secteur privé Min. 250/jour Autres métiers">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/journaliste.html">Journaliste</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span><span class="badge badge-salary">Min. 250/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous enquêtez, rédigez et diffusez des informations sur tous les sujets d’actualité. Reportages, interviews et vérification des sources remplissent vos journées. Votre crédibilité repose sur la fiabilité et l’objectivité de vos articles. Fondez votre propre journal ou rejoignez la rédaction d&#x27;une gazette déjà existante.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Communication et Lettres (LetCom)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 6 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-autres" data-sector="prive" data-diploma="required" data-spec="yes" data-search="Maître des jeux Vous supervisez le bon déroulement des salles d&#x27;arcade, des plateaux de jeux, des tables à jouer et des machines à sous. Votre sens de l’observation et votre autorité garantissent la réputation de votre salle de casino. Études en Sports et Loisirs (Sporlo) Études de Spécialisation en Ludologie Secteur privé Min. 100/jour Autres métiers">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="12" height="12" x="2" y="10" rx="2" ry="2"/><path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6"/><path d="M6 18h.01"/><path d="M10 14h.01"/><path d="M15 6h.01"/><path d="M18 9h.01"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/maitre-des-jeux.html">Maître des jeux</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span><span class="badge badge-salary">Min. 100/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous supervisez le bon déroulement des salles d&#x27;arcade, des plateaux de jeux, des tables à jouer et des machines à sous. Votre sens de l’observation et votre autorité garantissent la réputation de votre salle de casino.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Sports et Loisirs (Sporlo)<br><span class="job-spec-inline">+ Études de Spécialisation en Ludologie</span></span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-autres" data-sector="prive" data-diploma="required" data-spec="no" data-search="Agent Immobilier Vous accompagnez acheteurs et vendeurs dans leurs transactions de biens immobiliers. Visites, estimation, négociation et rédaction de compromis font partie de votre travail. Votre réseau et votre sens du marché local vous distinguent. Études en Architecture et Commerce (Arcom)  Secteur privé Min. 150/jour Autres métiers">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/agent-immobilier.html">Agent Immobilier</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span><span class="badge badge-salary">Min. 150/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous accompagnez acheteurs et vendeurs dans leurs transactions de biens immobiliers. Visites, estimation, négociation et rédaction de compromis font partie de votre travail. Votre réseau et votre sens du marché local vous distinguent.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Architecture et Commerce (Arcom)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 4 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          <article class="job-card theme-autres" data-sector="prive" data-diploma="required" data-spec="no" data-search="Écrivain Vous créez des histoires, des romans ou des scénarios pour captiver vos lecteurs. Recherche, inspiration et réécriture jalonnent votre processus créatif. Votre imagination et votre style personnel façonnent votre univers. Études en Communication et Lettres (LetCom)  Secteur privé Min. 250/jour Autres métiers">
+            <div class="job-card-head">
+              <span class="job-icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg></span>
+              <div class="job-head-text">
+                <h3><a href="metiers/ecrivain.html">Écrivain</a></h3>
+                <div class="badge-row"><span class="badge badge-prive">Secteur privé</span><span class="badge badge-salary">Min. 250/jour</span></div>
+              </div>
+            </div>
+            <p class="job-card-desc">Vous créez des histoires, des romans ou des scénarios pour captiver vos lecteurs. Recherche, inspiration et réécriture jalonnent votre processus créatif. Votre imagination et votre style personnel façonnent votre univers.</p>
+            <div class="job-card-req">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span><strong>Diplôme :</strong> Études en Communication et Lettres (LetCom)</span>
+            </div>
+            <div class="job-card-foot">
+              <span class="card-salary-meta" style="display:inline-flex;align-items:center;gap:0.35rem;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg> 5 lois applicables</span>
+              <span class="card-cta" aria-hidden="true">Consulter <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </article>
+          </div>
+        </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand"><img class="footer-logo" src="assets/logo.jpg" alt="" width="22" height="22"> Stéréopoly - Guide des Métiers</div>
+        <p class="footer-note">Guide communautaire indépendant des 28 métiers, diplômes et lois officielles de Stéréopoly.</p>
+      </div>
+      <nav class="footer-links" aria-label="Navigation pied de page">
+        <a href="index.html#repertoire">Tous les métiers</a>
+        <a href="index.html#cat-sans-diplome">Métiers sans diplôme</a>
+        <a href="https://stereopoly.fr" target="_blank" rel="noopener noreferrer">Jouer sur Stéréopoly <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
