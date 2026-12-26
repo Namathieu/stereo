@@ -21,11 +21,11 @@ Le répertoire propose également une **recherche instantanée**, des **filtres 
 
 ---
 
-## Transparence : projet codé par une IA
+## Transparence : développement assisté par IA
 
-Ce projet a été **entièrement codé avec l'aide d'une intelligence artificielle**, dans le but de rendre l'information sur les métiers de Stéréopoly plus lisible, structurée et rapide à consulter.
+Le **contenu** de ce guide (informations, explications et suivi des métiers) est **rédigé et maintenu par mes soins**. Le **code et l'implémentation technique du site** (HTML, CSS, JavaScript et mise en page) sont quant à eux **codés et implémentés à l'aide d'une intelligence artificielle**, afin de proposer une interface claire, lisible et rapide à consulter.
 
-Comme le jeu évolue régulièrement et qu'un contenu généré par IA peut comporter des imprécisions ou des oublis, **vos retours et corrections sont précieux** pour garder ce guide fiable et à jour.
+Comme Stéréopoly évolue régulièrement, **vos retours et corrections restent précieux** pour garder ce guide fiable et à jour.
 
 ---
 
